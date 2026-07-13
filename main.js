@@ -26,7 +26,7 @@ function makeProject(project) {
       </a>
       <div class="project-details">
         <p class="project-type">${project.type}</p>
-        <h3><a href="${project.links[0].href}" target="_blank" rel="noopener noreferrer">${project.title} ${arrow}</a></h3>
+        <h3><a href="${imageHref}" target="_blank" rel="noopener noreferrer">${project.title} ${arrow}</a></h3>
         <p class="project-description">${project.description}</p>
         <div class="project-links">${links}</div>
       </div>
